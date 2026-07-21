@@ -587,31 +587,81 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     }
 
-    // Lightbox modal functionality
+    // Lightbox modal functionality with gallery navigation
     const modal = document.getElementById("lightbox-modal");
     const modalImg = document.getElementById("lightbox-img");
     const modalTitle = document.getElementById("lightbox-title");
+    const modalCounter = document.getElementById("lightbox-counter");
     const modalClose = document.getElementById("lightbox-close");
+    const modalPrev = document.getElementById("lightbox-prev");
+    const modalNext = document.getElementById("lightbox-next");
+
+    let currentGalleryImages = [];
+    let currentImageIndex = 0;
+
+    function updateModalImage() {
+        if (currentGalleryImages.length === 0) return;
+        const activeImg = currentGalleryImages[currentImageIndex];
+        if (!activeImg) return;
+
+        modalImg.style.opacity = '0';
+        setTimeout(() => {
+            modalImg.src = activeImg.src;
+            modalImg.alt = activeImg.alt || "";
+            modalImg.style.opacity = '1';
+        }, 120);
+
+        const activeIntro = document.querySelector(".collection-intro.active .collection-main-title");
+        if (modalTitle) {
+            modalTitle.textContent = activeIntro ? activeIntro.textContent : "Claudia de Vilafamés";
+        }
+        if (modalCounter) {
+            modalCounter.textContent = `${currentImageIndex + 1} / ${currentGalleryImages.length}`;
+        }
+    }
+
+    function showPrevImage() {
+        if (currentGalleryImages.length <= 1) return;
+        currentImageIndex = (currentImageIndex - 1 + currentGalleryImages.length) % currentGalleryImages.length;
+        updateModalImage();
+    }
+
+    function showNextImage() {
+        if (currentGalleryImages.length <= 1) return;
+        currentImageIndex = (currentImageIndex + 1) % currentGalleryImages.length;
+        updateModalImage();
+    }
 
     if (modal && modalImg) {
         document.querySelectorAll(".gallery-item").forEach(item => {
             item.addEventListener("click", () => {
-                const img = item.querySelector("img");
-                const activeIntro = document.querySelector(".collection-intro.active .collection-main-title");
-                if (img) {
-                    modalImg.src = img.src;
-                    modalImg.alt = img.alt || "";
-                    if (modalTitle) {
-                        modalTitle.textContent = activeIntro ? activeIntro.textContent : "Claudia de Vilafamés";
-                    }
-                    modal.classList.add("open");
-                }
+                const clickedImg = item.querySelector("img");
+                if (!clickedImg) return;
+
+                const activeSection = item.closest(".collection-section") || document;
+                currentGalleryImages = Array.from(activeSection.querySelectorAll(".gallery-item img"));
+
+                currentImageIndex = currentGalleryImages.findIndex(img => img.src === clickedImg.src);
+                if (currentImageIndex === -1) currentImageIndex = 0;
+
+                updateModalImage();
+                modal.classList.add("open");
             });
         });
 
         if (modalClose) {
-            modalClose.addEventListener("click", () => {
-                modal.classList.remove("open");
+            modalClose.addEventListener("click", () => modal.classList.remove("open"));
+        }
+        if (modalPrev) {
+            modalPrev.addEventListener("click", (e) => {
+                e.stopPropagation();
+                showPrevImage();
+            });
+        }
+        if (modalNext) {
+            modalNext.addEventListener("click", (e) => {
+                e.stopPropagation();
+                showNextImage();
             });
         }
 
@@ -622,8 +672,13 @@ document.addEventListener("DOMContentLoaded", function() {
         });
 
         document.addEventListener("keydown", (e) => {
-            if (e.key === "Escape" && modal.classList.contains("open")) {
+            if (!modal.classList.contains("open")) return;
+            if (e.key === "Escape") {
                 modal.classList.remove("open");
+            } else if (e.key === "ArrowLeft") {
+                showPrevImage();
+            } else if (e.key === "ArrowRight") {
+                showNextImage();
             }
         });
     }

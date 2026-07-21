@@ -371,11 +371,16 @@
         </div>
     </footer>
 
-    <!-- LIGHTBOX MODAL PARA AMPLIAR IMÁGENES -->
+    <!-- LIGHTBOX MODAL PARA AMPLIAR IMÁGENES CON NAVEGACIÓN -->
     <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true">
-        <span id="lightbox-close" class="lightbox-close">&times;</span>
-        <img id="lightbox-img" class="lightbox-content" src="" alt="Obra de Claudia de Vilafamés">
-        <div id="lightbox-title" class="lightbox-caption"></div>
+        <span id="lightbox-close" class="lightbox-close" title="Tancar">&times;</span>
+        <button id="lightbox-prev" class="lightbox-arrow lightbox-prev" aria-label="Imatge anterior" title="Anterior">&#10094;</button>
+        <button id="lightbox-next" class="lightbox-arrow lightbox-next" aria-label="Imatge següent" title="Següent">&#10095;</button>
+        <div class="lightbox-container">
+            <img id="lightbox-img" class="lightbox-content" src="" alt="Obra de Claudia de Vilafamés">
+            <div id="lightbox-title" class="lightbox-caption"></div>
+            <div id="lightbox-counter" class="lightbox-counter"></div>
+        </div>
     </div>
 
     <!-- LÓGICA DE JAVASCRIPT -->
