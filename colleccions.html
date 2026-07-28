@@ -2,389 +2,553 @@
 <html lang="ca">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Claudia de Vilafamés | Col·leccions</title>
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Fuentes elegantes de Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Claudia de Vilafamés | Col·leccions</title>
+        <link rel="stylesheet" href="css/style.css">
+        <!-- Fuentes elegantes de Google Fonts -->
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+                rel="stylesheet">
 </head>
 
 <body>
-    <!-- CABECERA Y MENÚ -->
-    <header class="navbar">
-        <div class="logo-container">
-            <h1 class="site-title">CLAUDIA DE VILAFAMÉS</h1>
+        <!-- CABECERA Y MENÚ -->
+        <header class="navbar">
+                <div class="logo-container">
+                        <h1 class="site-title">CLAUDIA DE VILAFAMÉS</h1>
+                </div>
+                <div class="theme-switcher">
+                        <button id="theme-toggle-btn" class="theme-btn" title="Modo Oscuro / Mode Fosc"
+                                aria-label="Canviar tema">
+                                <svg class="sun-icon" viewBox="0 0 24 24" width="16" height="16" fill="none"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="5"></circle>
+                                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                                </svg>
+                                <svg class="moon-icon" viewBox="0 0 24 24" width="16" height="16" fill="none"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                                </svg>
+                        </button>
+                        <button id="accent-toggle-btn" class="theme-btn accent-btn"
+                                title="Cambiar color de acento / Canviar color d'accent"
+                                aria-label="Canviar color d'accent">
+                                <span class="accent-dot"></span>
+                        </button>
+                </div>
+                <nav class="main-nav">
+                        <ul class="nav-links">
+                                <li><a href="index.html" data-i18n="nav_home">Inici</a></li>
+                                <li><a href="colleccions.html" class="active"
+                                                data-i18n="nav_collections">Col·leccions</a></li>
+                                <li><a href="novetats.html" data-i18n="nav_news">Novetats</a></li>
+                                <li><a href="bio.html" data-i18n="nav_bio">Bio</a></li>
+                                <li><a href="contacte.html" data-i18n="nav_contact">Contacte</a></li>
+                        </ul>
+                        <div class="lang-switcher">
+                                <button onclick="changeLanguage('va')" class="lang-btn active" data-lang="va"
+                                        title="Valencià" aria-label="Valencià">
+                                        <svg class="flag-icon" viewBox="0 0 30 20" width="18" height="12"
+                                                aria-hidden="true">
+                                                <rect width="30" height="20" fill="#fcd116" />
+                                                <rect y="2.22" width="30" height="2.22" fill="#d81e05" />
+                                                <rect y="6.66" width="30" height="2.22" fill="#d81e05" />
+                                                <rect y="11.1" width="30" height="2.22" fill="#d81e05" />
+                                                <rect y="15.54" width="30" height="2.22" fill="#d81e05" />
+                                        </svg>
+                                </button>
+                                <button onclick="changeLanguage('es')" class="lang-btn" data-lang="es"
+                                        title="Castellano" aria-label="Castellano">
+                                        <svg class="flag-icon" viewBox="0 0 30 20" width="18" height="12"
+                                                aria-hidden="true">
+                                                <rect width="30" height="20" fill="#c60b1e" />
+                                                <rect y="5" width="30" height="10" fill="#ffc400" />
+                                        </svg>
+                                </button>
+                                <button onclick="changeLanguage('en')" class="lang-btn" data-lang="en" title="English"
+                                        aria-label="English">
+                                        <svg class="flag-icon" viewBox="0 0 30 20" width="18" height="12"
+                                                aria-hidden="true">
+                                                <clipPath id="uk-clip-colleccions">
+                                                        <rect width="30" height="20" />
+                                                </clipPath>
+                                                <g clip-path="url(#uk-clip-colleccions)">
+                                                        <rect width="30" height="20" fill="#012169" />
+                                                        <path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4" />
+                                                        <path d="M0 0l30 20M30 0L0 20" stroke="#c8102e"
+                                                                stroke-width="2.5" />
+                                                        <path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6" />
+                                                        <path d="M15 0v20M0 10h30" stroke="#c8102e"
+                                                                stroke-width="3.6" />
+                                                </g>
+                                        </svg>
+                                </button>
+                        </div>
+                </nav>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL: GALERÍA DE ARTE -->
+        <main class="collections-container">
+
+                <!-- 1. VISTA PRINCIPAL: PORTADAS DESTACADAS DE CADA SECCIÓN -->
+                <div id="collections-overview" class="collections-overview-grid">
+                        <div class="collection-cover-card" data-select="ceps">
+                                <img src="img/Coleccions/Ceps/CEP POR.jpg" alt="CEPS" loading="lazy">
+                                <div class="cover-overlay">
+                                        <h3 class="cover-title" data-i18n="col_title_ceps">CEPS</h3>
+                                </div>
+                        </div>
+                        <div class="collection-cover-card" data-select="fardells">
+                                <img src="img/Coleccions/Fardells/FAR POR.jpg" alt="FARDELLS" loading="lazy">
+                                <div class="cover-overlay">
+                                        <h3 class="cover-title" data-i18n="col_title_fardells">FARDELLS</h3>
+                                </div>
+                        </div>
+                        <div class="collection-cover-card" data-select="rostres-ocults">
+                                <img src="img/Coleccions/Rostres/ROS POR.jpg" alt="ROSTRES OCULTS" loading="lazy">
+                                <div class="cover-overlay">
+                                        <h3 class="cover-title" data-i18n="col_title_rostres">ROSTRES OCULTS</h3>
+                                </div>
+                        </div>
+                        <div class="collection-cover-card" data-select="joguines">
+                                <img src="img/Coleccions/Joguines/JOG POR.jpg" alt="JOGUINES" loading="lazy">
+                                <div class="cover-overlay">
+                                        <h3 class="cover-title" data-i18n="col_title_joguines">JOGUINES</h3>
+                                </div>
+                        </div>
+                        <div class="collection-cover-card" data-select="bodegons">
+                                <img src="img/Coleccions/Bodegons/BOD POR.jpg" alt="BODEGONS" loading="lazy">
+                                <div class="cover-overlay">
+                                        <h3 class="cover-title" data-i18n="col_title_bodegons">BODEGONS</h3>
+                                </div>
+                        </div>
+                        <div class="collection-cover-card" data-select="tardor">
+                                <img src="img/Coleccions/Tardor/Tar 35.jpg" alt="TARDOR" loading="lazy">
+                                <div class="cover-overlay">
+                                        <h3 class="cover-title" data-i18n="col_title_tardor">TARDOR</h3>
+                                </div>
+                        </div>
+                </div>
+
+                <!-- 2. TEXTO NARRATIVO FUSIONADO CON CADA COLECCIÓN -->
+                <div class="intros-container" style="display: none;">
+                        <div class="collection-intro" data-intro="ceps">
+                                <h2 class="collection-main-title" data-i18n="col_title_ceps">CEPS</h2>
+                                <div class="curatorial-statement">
+                                        <p class="collection-description-text" data-i18n="col_ceps_desc">La pandèmia em
+                                                va portar a
+                                                reflexionar sobre una pèrdua silenciosa però devastadora: la mort del
+                                                camp i la desaparició del
+                                                nostre entorn rural. Buscant una matèria que em permetera expressar de
+                                                manera metafòrica este
+                                                declivi de la nostra identitat i de la terra, vaig trobar el cep. Eixa
+                                                fusta seca i llenyosa que
+                                                un dia va ser sinònim de vida, de brots verds, de fruit i de vi, hui
+                                                —sense saba en els seus
+                                                teixits vasculars— representa l'abandó i la mort del nostre paisatge. En
+                                                esta sèrie he explorat
+                                                nous camins artístics: he continuat amb l'oli sobre tela, però he
+                                                incorporat la fotografia, el
+                                                carbó i les tècniques digitals.</p>
+                                </div>
+                        </div>
+                        <div class="collection-intro" data-intro="fardells">
+                                <h2 class="collection-main-title" data-i18n="col_title_fardells">FARDELLS</h2>
+                                <div class="curatorial-statement">
+                                        <p class="collection-description-text" data-i18n="col_fardells_desc">El punt de
+                                                partida d'aquesta
+                                                sèrie van ser les imatges de la televisió: gent que fugia de la seua
+                                                terra per escapar de les
+                                                guerres que assolaven els seus països. Recorde les fileres de persones
+                                                amb les pertinences dins
+                                                de maletes, però també aquelles altres, sobretot la gent gran, que duien
+                                                la seua vida embolicada
+                                                en mocadors. Aquella visió em va connectar directament amb els
+                                                desplaçats de la nostra Guerra
+                                                Civil i, molt especialment, amb el record de les meues àvies. Elles
+                                                també portaven les seues
+                                                coses dins d'un fardell; un embolcall que per a mi guardava un gran
+                                                misteri i que encenia.</p>
+                                </div>
+                        </div>
+                        <div class="collection-intro" data-intro="rostres-ocults">
+                                <h2 class="collection-main-title" data-i18n="col_title_rostres">ROSTRES OCULTS</h2>
+                                <div class="curatorial-statement">
+                                        <p class="collection-description-text" data-i18n="col_rostres_desc">Com que
+                                                m'importa molt el que
+                                                passa a la nostra societat, vaig pintar una sèrie de quadres a l'oli
+                                                anomenada 'Rostres ocults'.
+                                                Busque que les imatges impacten per la seua precisió, i les faig servir
+                                                per a denunciar
+                                                l'opressió, la soledat i l'angoixa que patim en aquest món modern, unes
+                                                ferides que afecten de
+                                                manera molt especial les dones.</p>
+                                </div>
+                        </div>
+                        <div class="collection-intro" data-intro="joguines">
+                                <h2 class="collection-main-title" data-i18n="col_title_joguines">JOGUINES</h2>
+                                <div class="curatorial-statement">
+                                        <p class="collection-description-text" data-i18n="col_joguines_desc">El
+                                                naixement de la meua filla
+                                                l’any 2002 va transformar la meua mirada com a pintora. Observar la seua
+                                                infantesa em va
+                                                inspirar a crear Joguines, una sèrie de bodegons on vaig substituir els
+                                                elements tradicionals
+                                                del gènere pels seus propis joguets. Nines i objectes plens de color que
+                                                poblaven la casa van
+                                                passar a ocupar el meu cavallet. En immortalitzar-los a través de la
+                                                pintura realista, el meu
+                                                objectiu anava més enllà de la tècnica: buscava atrapar el temps,
+                                                capturar la innocència del joc
+                                                i guardar per sempre, en la serenitat de la natura morta, la memòria
+                                                d'una etapa irrepetible.
+                                        </p>
+                                </div>
+                        </div>
+                        <div class="collection-intro" data-intro="bodegons">
+                                <h2 class="collection-main-title" data-i18n="col_title_bodegons">BODEGONS</h2>
+                                <div class="curatorial-statement">
+                                        <p class="collection-description-text" data-i18n="col_bodegons_desc">Els meus
+                                                bodegons són un refugi
+                                                de calma d'essència marcadament mediterrània. En aquest microcosmos
+                                                personal, em centre en
+                                                elements molt nostres: la calidesa de les fruites de la terra com els
+                                                codonys o les pomes, la
+                                                puresa de les peces de ceràmica i la fragilitat dels vidres.
+                                                M'obsessiona plasmar la realitat de
+                                                cada textura sobre fons neutres i foscos, buscant el contrast entre la
+                                                pell suau de la fruita,
+                                                la duresa opaca del fang i les transparències o els reflexos del
+                                                cristall. A través d'un joc
+                                                molt cuidat de llums, ombres i simetries, convertisc aquests objectes
+                                                quotidians en un espai de
+                                                reflexió i serenitat.</p>
+                                </div>
+                        </div>
+                        <div class="collection-intro" data-intro="tardor">
+                                <h2 class="collection-main-title" data-i18n="col_title_tardor">TARDOR</h2>
+                                <div class="curatorial-statement">
+                                        <p class="collection-description-text" data-i18n="col_tardor_desc">La sèrie
+                                                Tardor és una invitació
+                                                a contemplar la bellesa de la natura en el seu cicle de vida i mort. Més
+                                                enllà de la simple
+                                                representació visual, aquesta col·lecció vol evocar la sensació de
+                                                l'estació: les olors de terra
+                                                mullada després de la pluja, el moment precís en què els arbres es
+                                                desprenen de les seves fulles
+                                                i el pas de la calor al fred. El paisatge canvia de color i apareixen
+                                                tons groc, roig i terres.
+                                        </p>
+                                </div>
+                        </div>
+                </div>
+
+                <!-- 3. GALERÍA DE CUADROS DE CADA COLECCIÓN -->
+                <div class="gallery-grid" style="display: none;">
+
+                        <!-- --- SÈRIE CEPS --- -->
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 6.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 18.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 13.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 8.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 1.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 4.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 12.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 9.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 2.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 3.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 7.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 5.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 15.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 16.jpg"
+                                        alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
+
+                        <!-- --- SÈRIE FARDELLS --- -->
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 2.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 4.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 10.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 1.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 3.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 11.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 9.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 5.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/far 6.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 8.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 7.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 12.jpg"
+                                        alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
+
+                        <!-- --- SÈRIE ROSTRES OCULTS --- -->
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 4.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 3.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 21.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 15.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 16.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 1.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 6.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 2.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 10.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 12.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 8.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 13.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 20.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 17.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 18.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 7.jpg"
+                                        alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
+
+                        <!-- --- SÈRIE JOGUINES --- -->
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 1.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 2.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 3.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 4.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 5.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 7.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 8.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 9.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 10.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 11.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 6.jpg"
+                                        alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
+
+                        <!-- --- SÈRIE BODEGONS --- -->
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 12.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 28.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 21.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 22.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 27.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 16.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 3.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 8.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 19.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 23.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 25.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 26.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 15.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 4.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 30.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 31.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 32.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 46.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 33.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 34.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 36.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 37.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 47.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 44.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 38.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 43.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 10.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 41.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 42.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 40.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 60.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 56.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 52.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 50.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 53.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 49.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 59.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 54.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 48.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 61.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 57.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 58.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 51.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 63.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 65.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 66.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 67.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 95.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 88.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 72.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 73.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 81.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 77.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 76.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 75.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 80.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 69.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 71.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 70.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 74.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 91.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 94.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 96.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+
+
+                        <!-- --- SÈRIE TARDOR --- -->
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 11.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 13.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 9.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 20.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 14.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 17.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 24.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 62.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 7.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 29.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 97.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 35.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 83.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 86.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 85.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 84.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 55.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 64.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 1.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 45.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 5.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 68.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 79.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 89.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 87.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 82.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 78.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 18.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 2.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 6.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 39.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 90.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 92.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 93.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+
+                </div>
+
+                <!-- 4. NAVEGACIÓN EDITORIAL INFERIOR ENTRE COLECCIONES -->
+                <div class="collection-nav-bar" style="display: none;">
+                        <div id="prev-collection-btn" class="nav-direction-block prev-block" role="button"
+                                aria-label="Anterior">
+                                <span class="nav-dir-label" data-i18n="btn_prev">ANTERIOR</span>
+                                <span class="nav-dir-name">&larr; <span id="prev-collection-name">BODEGONS</span></span>
+                        </div>
+
+                        <div id="overview-collection-btn" class="nav-direction-block center-block" role="button"
+                                aria-label="Totes les Col·leccions">
+                                <span class="nav-dir-label" data-i18n="btn_overview_title">VISTA GENERAL</span>
+                                <span class="nav-dir-name" data-i18n="btn_all_collections">TOTES LES COL·LECCIONS</span>
+                        </div>
+
+                        <div id="next-collection-btn" class="nav-direction-block next-block" role="button"
+                                aria-label="Següent">
+                                <span class="nav-dir-label" data-i18n="btn_next">SEGÜENT</span>
+                                <span class="nav-dir-name"><span id="next-collection-name">FARDELLS</span> &rarr;</span>
+                        </div>
+                </div>
+        </main>
+
+        <!-- ENLACES A REDES SOCIALES -->
+        <section class="social-section">
+                <div class="social-links">
+                        <a href="https://www.instagram.com/claudiadevilafames" target="_blank"
+                                aria-label="Instagram Personal Claudia" class="social-link" title="Instagram Personal">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                        <path
+                                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                                <span data-i18n="social_ig_personal">IG Personal</span>
+                        </a>
+                        <a href="https://www.instagram.com/espaicreatiu.claudiadevil?igsh=cG1yMnVhZGl6bnBu"
+                                target="_blank" aria-label="Instagram Espai Creatiu" class="social-link"
+                                title="Instagram L'Espai Creatiu">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                        <path
+                                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                                <span data-i18n="social_ig_espai">IG L'Espai Creatiu</span>
+                        </a>
+                        <a href="https://www.facebook.com/people/Espai-Creatiu-Claudia-de-Vilafam%C3%A9s/61572954707556/?rdid=2bJ2zpOfAPpr7oRi&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1NcCYggXjY%2F"
+                                target="_blank" aria-label="Facebook Claudia" class="social-link" title="Facebook">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                                        <path
+                                                d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z" />
+                                </svg>
+                                <span data-i18n="social_fb">Facebook</span>
+                        </a>
+                </div>
+        </section>
+
+        <!-- PIE DE PÁGINA -->
+        <footer>
+                <div class="footer-content">
+                        <p data-i18n="footer_copyright">&copy; 2026 Hazard Carlos Samper. Tots els drets reservats.</p>
+                </div>
+        </footer>
+
+        <!-- LIGHTBOX MODAL PARA AMPLIAR IMÁGENES CON NAVEGACIÓN -->
+        <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true">
+                <span id="lightbox-close" class="lightbox-close" title="Tancar">&times;</span>
+                <button id="lightbox-prev" class="lightbox-arrow lightbox-prev" aria-label="Imatge anterior"
+                        title="Anterior">&#10094;</button>
+                <button id="lightbox-next" class="lightbox-arrow lightbox-next" aria-label="Imatge següent"
+                        title="Següent">&#10095;</button>
+                <div class="lightbox-container">
+                        <img id="lightbox-img" class="lightbox-content" src="" alt="Obra de Claudia de Vilafamés">
+                        <div id="lightbox-title" class="lightbox-caption"></div>
+                        <div id="lightbox-counter" class="lightbox-counter"></div>
+                </div>
         </div>
-        <div class="theme-switcher">
-            <button id="theme-toggle-btn" class="theme-btn" title="Modo Oscuro / Mode Fosc" aria-label="Canviar tema">
-                <svg class="sun-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="12" cy="12" r="5"></circle>
-                    <line x1="12" y1="1" x2="12" y2="3"></line>
-                    <line x1="12" y1="21" x2="12" y2="23"></line>
-                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                    <line x1="1" y1="12" x2="3" y2="12"></line>
-                    <line x1="21" y1="12" x2="23" y2="12"></line>
-                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                </svg>
-                <svg class="moon-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                </svg>
-            </button>
-        </div>
-        <nav class="main-nav">
-            <ul class="nav-links">
-                <li><a href="index.html" data-i18n="nav_home">Inici</a></li>
-                <li><a href="colleccions.html" class="active" data-i18n="nav_collections">Col·leccions</a></li>
-                <li><a href="novetats.html" data-i18n="nav_news">Novetats</a></li>
-                <li><a href="bio.html" data-i18n="nav_bio">Bio</a></li>
-                <li><a href="contacte.html" data-i18n="nav_contact">Contacte</a></li>
-            </ul>
-            <div class="lang-switcher">
-                <button onclick="changeLanguage('va')" class="lang-btn active" data-lang="va" title="Valencià" aria-label="Valencià">
-                    <svg class="flag-icon" viewBox="0 0 30 20" width="18" height="12" aria-hidden="true">
-                        <rect width="30" height="20" fill="#fcd116"/>
-                        <rect y="2.22" width="30" height="2.22" fill="#d81e05"/>
-                        <rect y="6.66" width="30" height="2.22" fill="#d81e05"/>
-                        <rect y="11.1" width="30" height="2.22" fill="#d81e05"/>
-                        <rect y="15.54" width="30" height="2.22" fill="#d81e05"/>
-                        <rect width="8" height="20" fill="#002b7f"/>
-                        <path d="M1.5 5h5l-1 4h-3z" fill="#fcd116"/>
-                        <circle cx="4" cy="13" r="1.2" fill="#d81e05"/>
-                    </svg>
-                </button>
-                <button onclick="changeLanguage('es')" class="lang-btn" data-lang="es" title="Castellano" aria-label="Castellano">
-                    <svg class="flag-icon" viewBox="0 0 30 20" width="18" height="12" aria-hidden="true">
-                        <rect width="30" height="20" fill="#c60b1e"/>
-                        <rect y="5" width="30" height="10" fill="#ffc400"/>
-                    </svg>
-                </button>
-                <button onclick="changeLanguage('en')" class="lang-btn" data-lang="en" title="English" aria-label="English">
-                    <svg class="flag-icon" viewBox="0 0 30 20" width="18" height="12" aria-hidden="true">
-                        <clipPath id="uk-clip-colleccions"><rect width="30" height="20"/></clipPath>
-                        <g clip-path="url(#uk-clip-colleccions)">
-                            <rect width="30" height="20" fill="#012169"/>
-                            <path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4"/>
-                            <path d="M0 0l30 20M30 0L0 20" stroke="#c8102e" stroke-width="2.5"/>
-                            <path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/>
-                            <path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.6"/>
-                        </g>
-                    </svg>
-                </button>
-            </div>
-        </nav>
-    </header>
 
-    <!-- CONTENIDO PRINCIPAL: GALERÍA DE ARTE -->
-    <main class="collections-container">
-
-        <!-- 1. VISTA PRINCIPAL: PORTADAS DESTACADAS DE CADA SECCIÓN -->
-        <div id="collections-overview" class="collections-overview-grid">
-            <div class="collection-cover-card" data-select="ceps">
-                <img src="img/Coleccions/Ceps/CEP POR.jpg" alt="CEPS" loading="lazy">
-                <div class="cover-overlay">
-                    <h3 class="cover-title" data-i18n="col_title_ceps">CEPS</h3>
-                </div>
-            </div>
-            <div class="collection-cover-card" data-select="fardells">
-                <img src="img/Coleccions/Fardells/FAR POR.jpg" alt="FARDELLS" loading="lazy">
-                <div class="cover-overlay">
-                    <h3 class="cover-title" data-i18n="col_title_fardells">FARDELLS</h3>
-                </div>
-            </div>
-            <div class="collection-cover-card" data-select="rostres-ocults">
-                <img src="img/Coleccions/Rostres/ROS POR.jpg" alt="ROSTRES OCULTS" loading="lazy">
-                <div class="cover-overlay">
-                    <h3 class="cover-title" data-i18n="col_title_rostres">ROSTRES OCULTS</h3>
-                </div>
-            </div>
-            <div class="collection-cover-card" data-select="joguines">
-                <img src="img/Coleccions/Joguines/JOG POR.jpg" alt="JOGUINES" loading="lazy">
-                <div class="cover-overlay">
-                    <h3 class="cover-title" data-i18n="col_title_joguines">JOGUINES</h3>
-                </div>
-            </div>
-            <div class="collection-cover-card" data-select="bodegons">
-                <img src="img/Coleccions/Bodegons/BOD POR.jpg" alt="BODEGONS" loading="lazy">
-                <div class="cover-overlay">
-                    <h3 class="cover-title" data-i18n="col_title_bodegons">BODEGONS</h3>
-                </div>
-            </div>
-        </div>
-
-        <!-- 2. TEXTO NARRATIVO FUSIONADO CON CADA COLECCIÓN -->
-        <div class="intros-container" style="display: none;">
-            <div class="collection-intro" data-intro="ceps">
-                <h2 class="collection-main-title" data-i18n="col_title_ceps">CEPS</h2>
-                <div class="curatorial-statement">
-                    <p class="collection-description-text" data-i18n="col_ceps_desc">La pandèmia em va portar a reflexionar sobre una pèrdua silenciosa però devastadora: la mort del camp i la desaparició del nostre entorn rural. Buscant una matèria que em permetera expressar de manera metafòrica este declivi de la nostra identitat i de la terra, vaig trobar el cep. Eixa fusta seca i llenyosa que un dia va ser sinònim de vida, de brots verds, de fruit i de vi, hui —sense saba en els seus teixits vasculars— representa l'abandó i la mort del nostre paisatge. En esta sèrie he explorat nous camins artístics: he continuat amb l'oli sobre tela, però he incorporat la fotografia, el carbó i les tècniques digitals.</p>
-                </div>
-            </div>
-            <div class="collection-intro" data-intro="fardells">
-                <h2 class="collection-main-title" data-i18n="col_title_fardells">FARDELLS</h2>
-                <div class="curatorial-statement">
-                    <p class="collection-description-text" data-i18n="col_fardells_desc">El punt de partida d'aquesta sèrie van ser les imatges de la televisió: gent que fugia de la seua terra per escapar de les guerres que assolaven els seus països. Recorde les fileres de persones amb les pertinences dins de maletes, però també aquelles altres, sobretot la gent gran, que duien la seua vida embolicada en mocadors. Aquella visió em va connectar directament amb els desplaçats de la nostra Guerra Civil i, molt especialment, amb el record de les meues àvies. Elles també portaven les seues coses dins d'un fardell; un embolcall que per a mi guardava un gran misteri i que encenia.</p>
-                </div>
-            </div>
-            <div class="collection-intro" data-intro="rostres-ocults">
-                <h2 class="collection-main-title" data-i18n="col_title_rostres">ROSTRES OCULTS</h2>
-                <div class="curatorial-statement">
-                    <p class="collection-description-text" data-i18n="col_rostres_desc">Com que m'importa molt el que passa a la nostra societat, vaig pintar una sèrie de quadres a l'oli anomenada 'Rostres ocults'. Busque que les imatges impacten per la seua precisió, i les faig servir per a denunciar l'opressió, la soledat i l'angoixa que patim en aquest món modern, unes ferides que afecten de manera molt especial les dones.</p>
-                </div>
-            </div>
-            <div class="collection-intro" data-intro="joguines">
-                <h2 class="collection-main-title" data-i18n="col_title_joguines">JOGUINES</h2>
-                <div class="curatorial-statement">
-                    <p class="collection-description-text" data-i18n="col_joguines_desc">El naixement de la meua filla l’any 2002 va transformar la meua mirada com a pintora. Observar la seua infantesa em va inspirar a crear Joguines, una sèrie de bodegons on vaig substituir els elements tradicionals del gènere pels seus propis joguets. Nines i objectes plens de color que poblaven la casa van passar a ocupar el meu cavallet. En immortalitzar-los a través de la pintura realista, el meu objectiu anava més enllà de la tècnica: buscava atrapar el temps, capturar la innocència del joc i guardar per sempre, en la serenitat de la natura morta, la memòria d'una etapa irrepetible.</p>
-                </div>
-            </div>
-            <div class="collection-intro" data-intro="bodegons">
-                <h2 class="collection-main-title" data-i18n="col_title_bodegons">BODEGONS</h2>
-                <div class="curatorial-statement">
-                    <p class="collection-description-text" data-i18n="col_bodegons_desc">Els meus bodegons són un refugi de calma d'essència marcadament mediterrània. En aquest microcosmos personal, em centre en elements molt nostres: la calidesa de les fruites de la terra com els codonys o les pomes, la puresa de les peces de ceràmica i la fragilitat dels vidres. M'obsessiona plasmar la realitat de cada textura sobre fons neutres i foscos, buscant el contrast entre la pell suau de la fruita, la duresa opaca del fang i les transparències o els reflexos del cristall. A través d'un joc molt cuidat de llums, ombres i simetries, convertisc aquests objectes quotidians en un espai de reflexió i serenitat.</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- 3. GALERÍA DE CUADROS DE CADA COLECCIÓN -->
-        <div class="gallery-grid" style="display: none;">
-
-            <!-- --- SÈRIE CEPS --- -->
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 1.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 2.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 3.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 4.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 5.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 6.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 7.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 8.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 9.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 10.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 11.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 12.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 13.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 14.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 15.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 16.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 17.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item ceps"><img src="img/Coleccions/Ceps/Cep 18.jpg" alt="CEPS - Claudia de Vilafamés" loading="lazy"></div>
-
-            <!-- --- SÈRIE FARDELLS --- -->
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 1.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 2.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 3.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 4.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 5.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/far 6.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 7.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 8.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 9.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 10.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 11.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item fardells"><img src="img/Coleccions/Fardells/Far 12.jpg" alt="FARDELLS - Claudia de Vilafamés" loading="lazy"></div>
-
-            <!-- --- SÈRIE ROSTRES OCULTS --- -->
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 1.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 2.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 3.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 4.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 6.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 7.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 8.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 9.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 10.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 11.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 12.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 13.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 15.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 16.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 17.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 18.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 20.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item rostres-ocults"><img src="img/Coleccions/Rostres/Ros 21.jpg" alt="ROSTRES OCULTS - Claudia de Vilafamés" loading="lazy"></div>
-
-            <!-- --- SÈRIE JOGUINES --- -->
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 1.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 2.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 3.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 4.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 5.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 6.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 7.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 8.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 9.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 10.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item joguines"><img src="img/Coleccions/Joguines/Jog 11.jpg" alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
-
-            <!-- --- SÈRIE BODEGONS --- -->
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 1.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 2.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 3.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 4.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 5.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 6.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 7.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 8.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 9.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 10.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 11.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 12.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 13.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 14.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 15.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 16.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 17.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 18.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 19.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 20.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 21.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 22.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 23.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 24.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 25.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 26.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 27.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 28.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 29.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 30.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 31.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 32.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 33.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 34.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 35.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 36.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 37.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 38.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 39.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 40.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 41.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 42.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 43.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 44.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 45.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 46.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 47.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 48.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 49.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 50.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 51.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 52.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 53.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 54.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 55.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 56.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 57.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 58.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 59.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 60.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 61.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 62.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 63.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 64.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 65.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 66.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 67.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 68.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 69.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 70.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 71.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 72.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 73.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 74.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 75.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 76.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 77.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 78.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 79.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 80.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 81.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 82.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 83.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 84.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 85.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 86.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 87.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 88.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 89.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 90.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 91.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 92.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 93.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 94.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 95.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 96.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 97.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 98.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-            <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 99.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-
-        </div>
-
-        <!-- 4. NAVEGACIÓN EDITORIAL INFERIOR ENTRE COLECCIONES -->
-        <div class="collection-nav-bar" style="display: none;">
-            <div id="prev-collection-btn" class="nav-direction-block prev-block" role="button" aria-label="Anterior">
-                <span class="nav-dir-label" data-i18n="btn_prev">ANTERIOR</span>
-                <span class="nav-dir-name">&larr; <span id="prev-collection-name">BODEGONS</span></span>
-            </div>
-            
-            <div id="overview-collection-btn" class="nav-direction-block center-block" role="button" aria-label="Totes les Col·leccions">
-                <span class="nav-dir-label" data-i18n="btn_overview_title">VISTA GENERAL</span>
-                <span class="nav-dir-name" data-i18n="btn_all_collections">TOTES LES COL·LECCIONS</span>
-            </div>
-            
-            <div id="next-collection-btn" class="nav-direction-block next-block" role="button" aria-label="Següent">
-                <span class="nav-dir-label" data-i18n="btn_next">SEGÜENT</span>
-                <span class="nav-dir-name"><span id="next-collection-name">FARDELLS</span> &rarr;</span>
-            </div>
-        </div>
-    </main>
-
-    <!-- ENLACES A REDES SOCIALES -->
-    <section class="social-section">
-        <div class="social-links">
-            <a href="https://www.instagram.com/claudiadevilafames" target="_blank" aria-label="Instagram Personal Claudia" class="social-link" title="Instagram Personal">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
-                </svg>
-                <span data-i18n="social_ig_personal">IG Personal</span>
-            </a>
-            <a href="https://www.instagram.com/espaicreatiu.claudiadevi" target="_blank" aria-label="Instagram Espai Creatiu" class="social-link" title="Instagram L'Espai Creatiu">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
-                </svg>
-                <span data-i18n="social_ig_espai">IG L'Espai Creatiu</span>
-            </a>
-            <a href="https://www.facebook.com/espaicreatiu.claudiadevilafames" target="_blank" aria-label="Facebook Claudia" class="social-link" title="Facebook">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-                    <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
-                </svg>
-                <span data-i18n="social_fb">Facebook</span>
-            </a>
-        </div>
-    </section>
-
-    <!-- PIE DE PÁGINA -->
-    <footer>
-        <div class="footer-content">
-            <p data-i18n="footer_copyright">&copy; 2026 Hazard Carlos Samper. Tots els drets reservats.</p>
-        </div>
-    </footer>
-
-    <!-- LIGHTBOX MODAL PARA AMPLIAR IMÁGENES CON NAVEGACIÓN -->
-    <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true">
-        <span id="lightbox-close" class="lightbox-close" title="Tancar">&times;</span>
-        <button id="lightbox-prev" class="lightbox-arrow lightbox-prev" aria-label="Imatge anterior" title="Anterior">&#10094;</button>
-        <button id="lightbox-next" class="lightbox-arrow lightbox-next" aria-label="Imatge següent" title="Següent">&#10095;</button>
-        <div class="lightbox-container">
-            <img id="lightbox-img" class="lightbox-content" src="" alt="Obra de Claudia de Vilafamés">
-            <div id="lightbox-title" class="lightbox-caption"></div>
-            <div id="lightbox-counter" class="lightbox-counter"></div>
-        </div>
-    </div>
-
-    <!-- LÓGICA DE JAVASCRIPT -->
-    <script src="js/main.js"></script>
+        <!-- LÓGICA DE JAVASCRIPT -->
+        <script src="js/main.js"></script>
 </body>
 
 </html>

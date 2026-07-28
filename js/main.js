@@ -57,11 +57,13 @@ const translations = {
         col_title_rostres: "ROSTRES OCULTS",
         col_title_joguines: "JOGUINES",
         col_title_bodegons: "BODEGONS",
+        col_title_tardor: "TARDOR",
         col_ceps_desc: "La pandèmia em va portar a reflexionar sobre una pèrdua silenciosa però devastadora: la mort del camp i la desaparició del nostre entorn rural. Buscant una matèria que em permetera expressar de manera metafòrica este declivi de la nostra identitat i de la terra, vaig trobar el cep. Eixa fusta seca i llenyosa que un dia va ser sinònim de vida, de brots verds, de fruit i de vi, hui —sense saba en els seus teixits vasculars— representa l'abandó i la mort del nostre paisatge. En esta sèrie he explorat nous camins artístics: he continuat amb l'oli sobre tela, però he incorporat la fotografia, el carbó i les tècniques digitals.",
         col_fardells_desc: "El punt de partida d'aquesta sèrie van ser les imatges de la televisió: gent que fugia de la seua terra per escapar de les guerres que assolaven els seus països. Recorde les fileres de persones amb les pertinences dins de maletes, però també aquelles altres, sobretot la gent gran, que duien la seua vida embolicada en mocadors. Aquella visió em va connectar directament amb els desplaçats de la nostra Guerra Civil i, molt especialment, amb el record de les meues àvies. Elles també portaven les seues coses dins d'un fardell; un embolcall que per a mi guardava un gran misteri i que encenia.",
         col_rostres_desc: "Com que m'importa molt el que passa a la nostra societat, vaig pintar una sèrie de quadres a l'oli anomenada 'Rostres ocults'. Busque que les imatges impacten per la seua precisió, i les faig servir per a denunciar l'opressió, la soledat i l'angoixa que patim en aquest món modern, unes ferides que afecten de manera molt especial les dones.",
         col_joguines_desc: "El naixement de la meua filla l’any 2002 va transformar la meua mirada com a pintora. Observar la seua infantesa em va inspirar a crear Joguines, una sèrie de bodegons on vaig substituir els elements tradicionals del gènere pels seus propis joguets. Nines i objectes plens de color que poblaven la casa van passar a ocupar el meu cavallet. En immortalitzar-los a través de la pintura realista, el meu objectiu anava més enllà de la tècnica: buscava atrapar el temps, capturar la innocència del joc i guardar per sempre, en la serenitat de la natura morta, la memòria d'una etapa irrepetible.",
         col_bodegons_desc: "Els meus bodegons són un refugi de calma d'essència marcadament mediterrània. En aquest microcosmos personal, em centre en elements molt nostres: la calidesa de les fruites de la terra com els codonys o les pomes, la puresa de les peces de ceràmica i la fragilitat dels vidres. M'obsessiona plasmar la realitat de cada textura sobre fons neutres i foscos, buscant el contrast entre la pell suau de la fruita, la duresa opaca del fang i les transparències o els reflexos del cristall. A través d'un joc molt cuidat de llums, ombres i simetries, convertisc aquests objectes quotidians en un espai de reflexió i serenitat.",
+        col_tardor_desc: "La sèrie Tardor és una invitació a contemplar la bellesa de la natura en el seu cicle de vida i mort. Més enllà de la simple representació visual, aquesta col·lecció vol evocar la sensació de l'estació: les olors de terra mullada després de la pluja, el moment precís en què els arbres es desprenen de les seves fulles i el pas de la calor al fred. El paisatge canvia de color i apareixen tons groc, roig i terres.",
         btn_prev: "ANTERIOR",
         btn_next: "SEGÜENT",
         btn_overview_title: "VISTA GENERAL",
@@ -71,6 +73,10 @@ const translations = {
         news_title: "NOVETATS I EXPOSICIONS",
         news_section_upcoming: "PROPERES EXPOSICIONS",
         news_to_be_announced: "Per anunciar",
+        ex_loma_title: "El present etern",
+        ex_loma_venue: "La Loma del Olvido",
+        ex_loma_loc: "Paratge del Pilar, s/n. Landete",
+        ex_loma_date: "De l'1 d'agost fins al 31 d'agost",
         news_section_history: "HISTÒRIC D'EXPOSICIONS",
         news_ex_indiv: "Exposicions individuals",
         news_ex_col: "Exposicions col·lectives",
@@ -149,11 +155,13 @@ const translations = {
         col_title_rostres: "ROSTROS OCULTOS",
         col_title_joguines: "JUGUETES",
         col_title_bodegons: "BODEGONES",
+        col_title_tardor: "OTOÑO",
         col_ceps_desc: "La pandemia me llevó a reflexionar sobre una pérdida silenciosa pero devastadora: la muerte del campo y la desaparición de nuestro entorno rural. Buscando una materia que me permitiera expresar de manera metafórica este declive de nuestra identidad y de la tierra, encontré la cepa. Esa madera seca y leñosa que un día fue sinónimo de vida, de brotes verdes, de fruto y de vino, hoy —sin savia en sus tejidos vasculares— representa el abandono, el olvido y la memoria de lo que se desvanece.",
         col_fardells_desc: "El punto de partida de esta serie fueron las imágenes de la televisión: gente que huía de su tierra para escapar de las guerras que asolaban sus países. Recuerdo las filas de personas con sus pertenencias dentro de maletas, pero también aquellas otras, sobre todo la gente mayor, que llevaban su vida envuelta en pañuelos. Aquella visión me conectó directamente con los desplazados de nuestra Guerra Civil y, muy especialmente, con el recuerdo de mis abuelas. Ellas también llevaban sus cosas dentro de un fardo; un envoltorio que para mí guardaba un gran misterio.",
         col_rostres_desc: "Como me importa mucho lo que pasa en nuestra sociedad, pinté una serie de cuadros al óleo llamada 'Rostros ocultos'. Busco que las imágenes impacten por su precisión, y las utilizo para denunciar la opresión, la soledad y la angustia que sufrimos en este mundo moderno, unas heridas que afectan de manera muy especial a las mujeres.",
         col_joguines_desc: "El nacimiento de mi hija en el año 2002 transformó mi mirada como pintora. Observar su infancia me inspiró a crear Juguetes, una serie de bodegones donde sustituí los elementos tradicionales del género por sus propios juguetes. Muñecas u objetos llenos de color que poblaban la casa pasaron a ocupar mi caballete. Al inmortalizarlos a través de la pintura realista, mi objetivo iba más allá de la técnica: buscaba atrapar el tiempo, capturar la inocencia del juego y guardar para siempre, en la serenidad de la naturaleza muerta, la memoria de una etapa irrepetible.",
         col_bodegons_desc: "Mis bodegones son un refugio de calma de esencia marcadamente mediterránea. En este microcosmos personal, me centro en elementos muy nuestros: la calidez de las frutas de la tierra como los membrillos o las manzanas, la pureza de las piezas de cerámica y la fragilidad de los cristales. Me obsesiona plasmar la realidad de cada textura sobre fondos neutros y oscuros, buscando el contraste entre la piel suave de la fruta, la dureza opaca del barro y las transparencias o reflexiones del cristal. A través de un juego muy cuidado de luces, sombras y simetrías, convierto estos objetos cotidianos en un espacio de reflexión y serenidad.",
+        col_tardor_desc: "La serie Otoño es una invitación a contemplar la belleza de la naturaleza en su ciclo de vida y muerte. Más allá de la simple representación visual, esta colección busca evocar la sensación de la estación: los olores a tierra mojada tras la lluvia, el momento preciso en el que los árboles se desprenden de sus hojas y el paso del calor al frío. El paisaje cambia de color y aparecen tonos amarillos, rojos y tierras.",
         btn_prev: "ANTERIOR",
         btn_next: "SIGUIENTE",
         btn_overview_title: "VISTA GENERAL",
@@ -163,6 +171,10 @@ const translations = {
         news_title: "NOVEDADES Y EXPOSICIONES",
         news_section_upcoming: "PRÓXIMAS EXPOSICIONES",
         news_to_be_announced: "Por anunciar",
+        ex_loma_title: "El presente eterno",
+        ex_loma_venue: "La Loma del Olvido",
+        ex_loma_loc: "Paraje del Pilar, s/n. Landete",
+        ex_loma_date: "Del 1 de agosto hasta el 31 de agosto",
         news_section_history: "HISTÓRICO DE EXPOSICIONES",
         news_ex_indiv: "Exposiciones individuales",
         news_ex_col: "Exposiciones colectivas",
@@ -241,11 +253,13 @@ const translations = {
         col_title_rostres: "HIDDEN FACES",
         col_title_joguines: "TOYS",
         col_title_bodegons: "STILL LIFES",
+        col_title_tardor: "AUTUMN",
         col_ceps_desc: "The pandemic led me to reflect on a silent yet devastating loss: the death of the countryside and the disappearance of our rural environment. Searching for a material that would allow me to metaphorically express this decline of our identity and land, I found the vine stock. That dry, woody branch that was once synonymous with life, green shoots, fruit, and wine, today —without sap in its vascular tissues— represents abandonment, oblivion, and the memory of what fades away.",
         col_fardells_desc: "The starting point for this series was the images on television: people fleeing their land to escape the wars ravaging their countries. I remember lines of people carrying their belongings in suitcases, but also others, especially the elderly, carrying their lives wrapped in headscarves. That vision connected me directly with the displaced people of our Civil War and, most especially, with the memory of my grandmothers. They too carried their things inside a bundle (fardell); a wrapping that held a great mystery for me.",
         col_rostres_desc: "Because I care deeply about what happens in our society, I painted a series of oil paintings called 'Hidden Faces'. I aim for the images to strike with their precision, using them to denounce the oppression, solitude, and anguish we suffer in this modern world, wounds that affect women in a very special way.",
         col_joguines_desc: "The birth of my daughter in 2002 transformed my perspective as a painter. Observing her childhood inspired me to create Toys, a series of still lifes where I replaced traditional genre elements with her own toys. Dolls and colorful objects that populated our home came to occupy my easel. In immortalizing them through realistic painting, my goal went beyond technique: I sought to catch time, capture the innocence of play, and preserve forever, in the serenity of still life, the memory of an unrepeatable stage of life.",
         col_bodegons_desc: "My still lifes are a refuge of calm with a distinctly Mediterranean essence. In this personal microcosm, I focus on elements close to us: the warmth of local fruits such as quinces or apples, the purity of ceramic pieces, and the fragility of glass. I am obsessed with capturing the reality of each texture against neutral and dark backgrounds, seeking the contrast between the smooth skin of fruit, the opaque hardness of clay, and the transparency or reflections of glass. Through a carefully crafted play of light, shadows, and symmetry, I transform these everyday objects into a space for reflection and serenity.",
+        col_tardor_desc: "The Autumn series is an invitation to contemplate the beauty of nature in its cycle of life and death. Beyond simple visual representation, this collection seeks to evoke the feeling of the season: the smells of wet earth after the rain, the precise moment when trees shed their leaves, and the transition from warmth to cold. The landscape changes color, and yellow, red, and earth tones appear.",
         btn_prev: "PREVIOUS",
         btn_next: "NEXT",
         btn_overview_title: "OVERVIEW",
@@ -255,6 +269,10 @@ const translations = {
         news_title: "NEWS AND EXHIBITIONS",
         news_section_upcoming: "UPCOMING EXHIBITIONS",
         news_to_be_announced: "To be announced",
+        ex_loma_title: "The Eternal Present",
+        ex_loma_venue: "La Loma del Olvido",
+        ex_loma_loc: "Paraje del Pilar, s/n. Landete",
+        ex_loma_date: "From August 1st to August 31st",
         news_section_history: "EXHIBITION HISTORY",
         news_ex_indiv: "Solo exhibitions",
         news_ex_col: "Group exhibitions",
@@ -362,12 +380,27 @@ document.addEventListener("DOMContentLoaded", function() {
         document.body.classList.add("dark-theme");
     }
     
+    // Initialize Accent Color from localStorage
+    const savedAccent = localStorage.getItem("preferred_accent");
+    if (savedAccent === "red") {
+        document.body.classList.add("accent-red");
+    }
+    
     const themeToggleBtn = document.getElementById("theme-toggle-btn");
     if (themeToggleBtn) {
         themeToggleBtn.addEventListener("click", function() {
             document.body.classList.toggle("dark-theme");
             const isDark = document.body.classList.contains("dark-theme");
             localStorage.setItem("preferred_theme", isDark ? "dark" : "light");
+        });
+    }
+
+    const accentToggleBtn = document.getElementById("accent-toggle-btn");
+    if (accentToggleBtn) {
+        accentToggleBtn.addEventListener("click", function() {
+            document.body.classList.toggle("accent-red");
+            const isRed = document.body.classList.contains("accent-red");
+            localStorage.setItem("preferred_accent", isRed ? "red" : "green");
         });
     }
 
@@ -402,7 +435,7 @@ document.addEventListener("DOMContentLoaded", function() {
     }
     
     // Gallery filter & Collection Navigation logic for colleccions.html
-    const collectionsOrder = ["ceps", "fardells", "rostres-ocults", "joguines", "bodegons"];
+    const collectionsOrder = ["ceps", "fardells", "rostres-ocults", "joguines", "bodegons", "tardor"];
     let currentCollectionIndex = -1; // -1 means overview mode
     const filterButtons = document.querySelectorAll(".filter-btn");
     const overviewGrid = document.getElementById("collections-overview");
@@ -422,6 +455,10 @@ document.addEventListener("DOMContentLoaded", function() {
         if (galleryGrid) galleryGrid.style.display = "none";
         if (introsContainer) introsContainer.style.display = "none";
         if (navBar) navBar.style.display = "none";
+        
+        // Hide sorting controls
+        const sortingControls = document.getElementById("sorting-controls");
+        if (sortingControls) sortingControls.style.display = "none";
 
         if (overviewGrid) {
             overviewGrid.style.display = "grid";
@@ -442,6 +479,17 @@ document.addEventListener("DOMContentLoaded", function() {
         if (overviewGrid) overviewGrid.style.display = "none";
         if (introsContainer) introsContainer.style.display = "block";
         if (navBar) navBar.style.display = "flex";
+        
+        // Show sorting controls
+        const sortingControls = document.getElementById("sorting-controls");
+        if (sortingControls) {
+            sortingControls.style.display = "flex";
+            // Ensure sorting mode is deactivated when switching collections
+            const grid = document.querySelector(".gallery-grid");
+            if (grid && grid.classList.contains("sorting-mode")) {
+                window.toggleSortingMode(); // turns it off
+            }
+        }
         if (galleryGrid) galleryGrid.style.display = "block";
 
         // 1. Update filter tab buttons
@@ -466,21 +514,24 @@ document.addEventListener("DOMContentLoaded", function() {
                 "fardells": "FARDELLS",
                 "rostres-ocults": "ROSTRES OCULTS",
                 "joguines": "JOGUINES",
-                "bodegons": "BODEGONS"
+                "bodegons": "BODEGONS",
+                "tardor": "TARDOR"
             },
             es: {
                 "ceps": "CEPAS",
                 "fardells": "FARDOS",
                 "rostres-ocults": "ROSTROS OCULTOS",
                 "joguines": "JUGUETES",
-                "bodegons": "BODEGONES"
+                "bodegons": "BODEGONES",
+                "tardor": "OTOÑO"
             },
             en: {
                 "ceps": "VINE STOCKS",
                 "fardells": "BUNDLES",
                 "rostres-ocults": "HIDDEN FACES",
                 "joguines": "TOYS",
-                "bodegons": "STILL LIFES"
+                "bodegons": "STILL LIFES",
+                "tardor": "AUTUMN"
             }
         };
 
@@ -729,4 +780,129 @@ document.addEventListener("DOMContentLoaded", function() {
             });
         });
     }
+    // --- TEMPORARY SORTING MODE FOR COLLECTIONS ---
+    let dragSrcEl = null;
+
+    window.toggleSortingMode = function() {
+        const grid = document.querySelector(".gallery-grid");
+        const toggleBtn = document.getElementById("toggle-sort-btn");
+        const exportBtn = document.getElementById("export-sort-btn");
+        const outputContainer = document.getElementById("export-output-container");
+        
+        if (!grid || !toggleBtn) return;
+
+        const isSorting = grid.classList.toggle("sorting-mode");
+        const activeSlug = collectionsOrder[currentCollectionIndex];
+        const items = grid.querySelectorAll(`.gallery-item.${activeSlug}`);
+
+        if (isSorting) {
+            toggleBtn.textContent = "Desactivar Modo Ordenar";
+            toggleBtn.style.borderColor = "#ff3b30";
+            toggleBtn.style.color = "#ff3b30";
+            if (exportBtn) exportBtn.style.display = "inline-block";
+
+            items.forEach(item => {
+                item.setAttribute("draggable", "true");
+                item.addEventListener("dragstart", handleDragStart, false);
+                item.addEventListener("dragenter", handleDragEnter, false);
+                item.addEventListener("dragover", handleDragOver, false);
+                item.addEventListener("dragleave", handleDragLeave, false);
+                item.addEventListener("drop", handleDrop, false);
+                item.addEventListener("dragend", handleDragEnd, false);
+            });
+        } else {
+            toggleBtn.textContent = "Activar Modo Ordenar";
+            toggleBtn.style.borderColor = "";
+            toggleBtn.style.color = "";
+            if (exportBtn) exportBtn.style.display = "none";
+            if (outputContainer) outputContainer.style.display = "none";
+
+            items.forEach(item => {
+                item.removeAttribute("draggable");
+                item.removeEventListener("dragstart", handleDragStart, false);
+                item.removeEventListener("dragenter", handleDragEnter, false);
+                item.removeEventListener("dragover", handleDragOver, false);
+                item.removeEventListener("dragleave", handleDragLeave, false);
+                item.removeEventListener("drop", handleDrop, false);
+                item.removeEventListener("dragend", handleDragEnd, false);
+            });
+        }
+    };
+
+    function handleDragStart(e) {
+        dragSrcEl = this;
+        e.dataTransfer.effectAllowed = 'move';
+        e.dataTransfer.setData('text/html', this.innerHTML);
+        this.style.opacity = '0.4';
+    }
+
+    function handleDragOver(e) {
+        if (e.preventDefault) {
+            e.preventDefault();
+        }
+        e.dataTransfer.dropEffect = 'move';
+        return false;
+    }
+
+    function handleDragEnter(e) {
+        this.classList.add('over');
+    }
+
+    function handleDragLeave(e) {
+        this.classList.remove('over');
+    }
+
+    function handleDrop(e) {
+        if (e.stopPropagation) {
+            e.stopPropagation();
+        }
+        if (dragSrcEl !== this) {
+            const parent = this.parentNode;
+            const children = Array.from(parent.children);
+            const dragIdx = children.indexOf(dragSrcEl);
+            const dropIdx = children.indexOf(this);
+
+            if (dragIdx < dropIdx) {
+                parent.insertBefore(dragSrcEl, this.nextSibling);
+            } else {
+                parent.insertBefore(dragSrcEl, this);
+            }
+        }
+        return false;
+    }
+
+    function handleDragEnd(e) {
+        this.style.opacity = '1';
+        const grid = document.querySelector(".gallery-grid");
+        if (grid) {
+            grid.querySelectorAll(".gallery-item").forEach(item => {
+                item.classList.remove('over');
+            });
+        }
+    }
+
+    window.exportSortedHTML = function() {
+        const grid = document.querySelector(".gallery-grid");
+        const outputContainer = document.getElementById("export-output-container");
+        const outputTextarea = document.getElementById("export-output");
+        
+        if (!grid || !outputContainer || !outputTextarea) return;
+
+        const activeSlug = collectionsOrder[currentCollectionIndex];
+        const items = grid.querySelectorAll(`.gallery-item.${activeSlug}`);
+        let htmlLines = [];
+
+        items.forEach(item => {
+            const img = item.querySelector("img");
+            if (img) {
+                const src = img.getAttribute("src");
+                const alt = img.getAttribute("alt");
+                const loading = img.getAttribute("loading") || "lazy";
+                htmlLines.push(`            <div class="gallery-item ${activeSlug}"><img src="${src}" alt="${alt}" loading="${loading}"></div>`);
+            }
+        });
+
+        outputTextarea.value = htmlLines.join("\n");
+        outputContainer.style.display = "block";
+    };
 });

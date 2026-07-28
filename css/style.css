@@ -729,12 +729,12 @@ footer {
     object-fit: cover;
     display: block;
     transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94), opacity 0.6s ease;
-    opacity: 0.88;
+    opacity: 0.98;
 }
 
 .collection-cover-card:hover img {
     transform: scale(1.06);
-    opacity: 0.98;
+    opacity: 1;
 }
 
 .cover-overlay {
@@ -743,7 +743,7 @@ footer {
     left: 0;
     width: 100%;
     height: 100%;
-    background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.2) 60%, rgba(0,0,0,0) 100%);
+    background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, rgba(0,0,0,0.15) 50%, rgba(0,0,0,0) 100%);
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -1129,6 +1129,18 @@ footer {
     overflow: hidden;
     box-shadow: var(--shadow-sm);
     align-items: center;
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.exhibition-card-link {
+    display: block;
+    text-decoration: none;
+}
+
+.exhibition-card-link:hover .exhibition-card {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--brand-green);
 }
 
 .exhibition-img {
@@ -1558,4 +1570,52 @@ textarea.form-control {
         gap: 22px;
     }
 }
+
+/* --- TEMPORARY SORTING TOOL STYLES --- */
+.gallery-grid.sorting-mode .gallery-item {
+    border: 2px dashed var(--brand-green, #109438);
+    cursor: move;
+    transform: scale(0.98);
+    opacity: 0.9;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.gallery-grid.sorting-mode .gallery-item:hover {
+    transform: scale(1.01);
+    opacity: 1;
+}
+.gallery-grid.sorting-mode .gallery-item.over {
+    border: 2px solid #ff3b30;
+    transform: scale(1.03);
+}
+
+/* --- ACCENT COLOR: RED --- */
+body.accent-red {
+    --brand-green: #c2182c; /* Beautiful Mediterranean red matching the logo */
+}
+body.dark-theme.accent-red {
+    --brand-green: #ff5f6e; /* Bright, high-contrast red for dark theme */
+}
+
+.theme-switcher {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+.accent-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+}
+.accent-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--brand-green);
+    border: 1px solid currentColor;
+    transition: background-color 0.3s ease;
+}
+
+
 
