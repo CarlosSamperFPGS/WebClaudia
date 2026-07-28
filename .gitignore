@@ -3,3 +3,11 @@ DatosWordPress/
 README.txt
 README.md
 STYLE_GUIDE.md
+
+# Archivos descargados o basura temporal
+*.zip
+*.torrent
+*.apk
+*.exe
+ARK.Smart.Breeding*/
+*Smart.Breeding*
