@@ -1571,23 +1571,6 @@ textarea.form-control {
     }
 }
 
-/* --- TEMPORARY SORTING TOOL STYLES --- */
-.gallery-grid.sorting-mode .gallery-item {
-    border: 2px dashed var(--brand-green, #109438);
-    cursor: move;
-    transform: scale(0.98);
-    opacity: 0.9;
-    transition: transform 0.2s ease, opacity 0.2s ease;
-}
-.gallery-grid.sorting-mode .gallery-item:hover {
-    transform: scale(1.01);
-    opacity: 1;
-}
-.gallery-grid.sorting-mode .gallery-item.over {
-    border: 2px solid #ff3b30;
-    transform: scale(1.03);
-}
-
 /* --- ACCENT COLOR: RED --- */
 body.accent-red {
     --brand-green: #c2182c; /* Beautiful Mediterranean red matching the logo */

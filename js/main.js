@@ -456,9 +456,7 @@ document.addEventListener("DOMContentLoaded", function() {
         if (introsContainer) introsContainer.style.display = "none";
         if (navBar) navBar.style.display = "none";
         
-        // Hide sorting controls
-        const sortingControls = document.getElementById("sorting-controls");
-        if (sortingControls) sortingControls.style.display = "none";
+
 
         if (overviewGrid) {
             overviewGrid.style.display = "grid";
@@ -480,16 +478,7 @@ document.addEventListener("DOMContentLoaded", function() {
         if (introsContainer) introsContainer.style.display = "block";
         if (navBar) navBar.style.display = "flex";
         
-        // Show sorting controls
-        const sortingControls = document.getElementById("sorting-controls");
-        if (sortingControls) {
-            sortingControls.style.display = "flex";
-            // Ensure sorting mode is deactivated when switching collections
-            const grid = document.querySelector(".gallery-grid");
-            if (grid && grid.classList.contains("sorting-mode")) {
-                window.toggleSortingMode(); // turns it off
-            }
-        }
+
         if (galleryGrid) galleryGrid.style.display = "block";
 
         // 1. Update filter tab buttons
@@ -780,129 +769,5 @@ document.addEventListener("DOMContentLoaded", function() {
             });
         });
     }
-    // --- TEMPORARY SORTING MODE FOR COLLECTIONS ---
-    let dragSrcEl = null;
 
-    window.toggleSortingMode = function() {
-        const grid = document.querySelector(".gallery-grid");
-        const toggleBtn = document.getElementById("toggle-sort-btn");
-        const exportBtn = document.getElementById("export-sort-btn");
-        const outputContainer = document.getElementById("export-output-container");
-        
-        if (!grid || !toggleBtn) return;
-
-        const isSorting = grid.classList.toggle("sorting-mode");
-        const activeSlug = collectionsOrder[currentCollectionIndex];
-        const items = grid.querySelectorAll(`.gallery-item.${activeSlug}`);
-
-        if (isSorting) {
-            toggleBtn.textContent = "Desactivar Modo Ordenar";
-            toggleBtn.style.borderColor = "#ff3b30";
-            toggleBtn.style.color = "#ff3b30";
-            if (exportBtn) exportBtn.style.display = "inline-block";
-
-            items.forEach(item => {
-                item.setAttribute("draggable", "true");
-                item.addEventListener("dragstart", handleDragStart, false);
-                item.addEventListener("dragenter", handleDragEnter, false);
-                item.addEventListener("dragover", handleDragOver, false);
-                item.addEventListener("dragleave", handleDragLeave, false);
-                item.addEventListener("drop", handleDrop, false);
-                item.addEventListener("dragend", handleDragEnd, false);
-            });
-        } else {
-            toggleBtn.textContent = "Activar Modo Ordenar";
-            toggleBtn.style.borderColor = "";
-            toggleBtn.style.color = "";
-            if (exportBtn) exportBtn.style.display = "none";
-            if (outputContainer) outputContainer.style.display = "none";
-
-            items.forEach(item => {
-                item.removeAttribute("draggable");
-                item.removeEventListener("dragstart", handleDragStart, false);
-                item.removeEventListener("dragenter", handleDragEnter, false);
-                item.removeEventListener("dragover", handleDragOver, false);
-                item.removeEventListener("dragleave", handleDragLeave, false);
-                item.removeEventListener("drop", handleDrop, false);
-                item.removeEventListener("dragend", handleDragEnd, false);
-            });
-        }
-    };
-
-    function handleDragStart(e) {
-        dragSrcEl = this;
-        e.dataTransfer.effectAllowed = 'move';
-        e.dataTransfer.setData('text/html', this.innerHTML);
-        this.style.opacity = '0.4';
-    }
-
-    function handleDragOver(e) {
-        if (e.preventDefault) {
-            e.preventDefault();
-        }
-        e.dataTransfer.dropEffect = 'move';
-        return false;
-    }
-
-    function handleDragEnter(e) {
-        this.classList.add('over');
-    }
-
-    function handleDragLeave(e) {
-        this.classList.remove('over');
-    }
-
-    function handleDrop(e) {
-        if (e.stopPropagation) {
-            e.stopPropagation();
-        }
-        if (dragSrcEl !== this) {
-            const parent = this.parentNode;
-            const children = Array.from(parent.children);
-            const dragIdx = children.indexOf(dragSrcEl);
-            const dropIdx = children.indexOf(this);
-
-            if (dragIdx < dropIdx) {
-                parent.insertBefore(dragSrcEl, this.nextSibling);
-            } else {
-                parent.insertBefore(dragSrcEl, this);
-            }
-        }
-        return false;
-    }
-
-    function handleDragEnd(e) {
-        this.style.opacity = '1';
-        const grid = document.querySelector(".gallery-grid");
-        if (grid) {
-            grid.querySelectorAll(".gallery-item").forEach(item => {
-                item.classList.remove('over');
-            });
-        }
-    }
-
-    window.exportSortedHTML = function() {
-        const grid = document.querySelector(".gallery-grid");
-        const outputContainer = document.getElementById("export-output-container");
-        const outputTextarea = document.getElementById("export-output");
-        
-        if (!grid || !outputContainer || !outputTextarea) return;
-
-        const activeSlug = collectionsOrder[currentCollectionIndex];
-        const items = grid.querySelectorAll(`.gallery-item.${activeSlug}`);
-        let htmlLines = [];
-
-        items.forEach(item => {
-            const img = item.querySelector("img");
-            if (img) {
-                const src = img.getAttribute("src");
-                const alt = img.getAttribute("alt");
-                const loading = img.getAttribute("loading") || "lazy";
-                htmlLines.push(`            <div class="gallery-item ${activeSlug}"><img src="${src}" alt="${alt}" loading="${loading}"></div>`);
-            }
-        });
-
-        outputTextarea.value = htmlLines.join("\n");
-        outputContainer.style.display = "block";
-    };
 });

@@ -251,28 +251,7 @@
                                 </div>
                         </div>
                 </div>
-                <!-- CONTROLES DE ORDENACIÓN (TEMPORAL) -->
-                <div id="sorting-controls" class="sorting-controls-bar"
-                        style="display: none; justify-content: center; align-items: center; gap: 15px; margin: 20px 0; padding: 15px; background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 8px;">
-                        <button id="toggle-sort-btn" class="theme-btn"
-                                style="padding: 8px 16px; font-size: 0.9rem; border-radius: 4px; border: 1px solid var(--brand-green); color: var(--brand-green); cursor: pointer; transition: all 0.3s;"
-                                onclick="toggleSortingMode()">
-                                Activar Modo Ordenar
-                        </button>
-                        <button id="export-sort-btn" class="theme-btn"
-                                style="padding: 8px 16px; font-size: 0.9rem; border-radius: 4px; border: 1px solid var(--brand-green); background-color: var(--brand-green); color: white; cursor: pointer; transition: all 0.3s; display: none;"
-                                onclick="exportSortedHTML()">
-                                Exportar Orden
-                        </button>
-                        <div id="export-output-container" style="display: none; width: 100%; margin-top: 15px;">
-                                <p style="font-size: 0.85rem; margin-bottom: 5px; color: var(--text-muted);">Copia este
-                                        código HTML y pégalo en el bloque correspondiente de la galería en
-                                        <code>colleccions.html</code>:</p>
-                                <textarea id="export-output"
-                                        style="width: 100%; height: 150px; font-family: monospace; font-size: 0.8rem; padding: 10px; border: 1px solid var(--border-color); background: var(--bg-light); color: var(--text-dark); border-radius: 4px;"
-                                        readonly></textarea>
-                        </div>
-                </div>
+
 
                 <!-- 3. GALERÍA DE CUADROS DE CADA COLECCIÓN -->
                 <div class="gallery-grid" style="display: none;">
@@ -392,105 +371,201 @@
                                         alt="JOGUINES - Claudia de Vilafamés" loading="lazy"></div>
 
                         <!-- --- SÈRIE BODEGONS --- -->
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 12.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 28.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 21.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 22.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 27.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 16.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 3.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 8.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 19.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 23.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 25.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 26.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 15.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 4.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 30.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 31.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 32.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 46.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 33.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 34.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 36.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 37.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 47.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 44.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 38.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 43.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 10.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 41.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 42.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 40.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 60.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 56.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 52.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 50.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 53.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 49.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 59.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 54.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 48.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 61.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 57.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 58.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 51.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 63.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 65.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 66.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 67.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 95.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 88.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 72.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 73.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 81.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 77.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 76.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 75.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 80.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 69.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 71.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 70.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 74.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 91.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 94.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 96.jpg" alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 12.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 28.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 21.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 22.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 27.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 16.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 3.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 8.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 19.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 23.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 25.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 26.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 15.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 4.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 30.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 31.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 32.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 46.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 33.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 34.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 36.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 37.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 47.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 44.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 38.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 43.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 10.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 41.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 42.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 40.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 60.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 56.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 52.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 50.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 53.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 49.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 59.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 54.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 48.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 61.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 57.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 58.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 51.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 63.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 65.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 66.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 67.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 95.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 88.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 72.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 73.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 81.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 77.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 76.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 75.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 80.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 69.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 71.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 70.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 74.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 91.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 94.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item bodegons"><img src="img/Coleccions/Bodegons/Bod 96.jpg"
+                                        alt="BODEGONS - Claudia de Vilafamés" loading="lazy"></div>
 
 
                         <!-- --- SÈRIE TARDOR --- -->
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 11.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 13.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 9.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 20.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 14.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 17.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 62.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 7.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 29.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 24.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 35.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 97.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 83.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 86.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 85.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 84.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 55.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 1.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 45.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 5.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 89.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 68.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 79.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 82.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 78.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 18.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 87.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 2.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 6.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 39.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 90.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 92.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
-                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 93.jpg" alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 11.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 13.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 9.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 20.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 14.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 17.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 62.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 7.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 29.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 24.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 35.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 97.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 83.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 86.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 85.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 84.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 55.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 1.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 45.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 5.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 89.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 68.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 79.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 82.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 78.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 18.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 87.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 2.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 6.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 39.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 90.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 92.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
+                        <div class="gallery-item tardor"><img src="img/Coleccions/Tardor/Tar 93.jpg"
+                                        alt="TARDOR - Claudia de Vilafamés" loading="lazy"></div>
 
 
                 </div>
