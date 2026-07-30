@@ -48,6 +48,7 @@ const translations = {
         cv_b3: "Pintores de Castellón. Del neoclasicismo al arte contemporáneo. Gascó Sidro, Antonio J. València 1996.",
         cv_b4: "Artistas valencianos contemporáneos. Berenguer Palau, Lorenzo. València 1997.",
         cv_b5: "Museu d’art contemporani de Vilafamés, Vicente Aguilera Cerni. Blasco Carrascosa, Juan Angel. Generalitat Valenciana 2001.",
+        cv_b6: "Ceps: Vida i mort. Ajuntament de Vila-real, 2023. ISBN: 978-84-18108-45-7",
         
         // Collections page
         col_title: "COL·LECCIONS",
@@ -146,6 +147,7 @@ const translations = {
         cv_b3: "Pintores de Castellón. Del neoclasicismo al arte contemporáneo. Gascó Sidro, Antonio J. Valencia 1996.",
         cv_b4: "Artistas valencianos contemporáneos. Berenguer Palau, Lorenzo. Valencia 1997.",
         cv_b5: "Museu d’art contemporani de Vilafamés, Vicente Aguilera Cerni. Blasco Carrascosa, Juan Angel. Generalitat Valenciana 2001.",
+        cv_b6: "Ceps: Vida i mort. Ajuntament de Vila-real, 2023. ISBN: 978-84-18108-45-7",
         
         // Collections page
         col_title: "COLECCIONES",
@@ -244,6 +246,7 @@ const translations = {
         cv_b3: "Pintores de Castellón. Del neoclasicismo al arte contemporáneo. Gascó Sidro, Antonio J. Valencia 1996.",
         cv_b4: "Artistas valencianos contemporáneos. Berenguer Palau, Lorenzo. Valencia 1997.",
         cv_b5: "Museu d’art contemporani de Vilafamés, Vicente Aguilera Cerni. Blasco Carrascosa, Juan Angel. Generalitat Valenciana 2001.",
+        cv_b6: "Ceps: Vida i mort. Ajuntament de Vila-real, 2023. ISBN: 978-84-18108-45-7",
         
         // Collections page
         col_title: "COLLECTIONS",
@@ -380,11 +383,7 @@ document.addEventListener("DOMContentLoaded", function() {
         document.body.classList.add("dark-theme");
     }
     
-    // Initialize Accent Color from localStorage
-    const savedAccent = localStorage.getItem("preferred_accent");
-    if (savedAccent === "red") {
-        document.body.classList.add("accent-red");
-    }
+
     
     const themeToggleBtn = document.getElementById("theme-toggle-btn");
     if (themeToggleBtn) {
@@ -395,14 +394,7 @@ document.addEventListener("DOMContentLoaded", function() {
         });
     }
 
-    const accentToggleBtn = document.getElementById("accent-toggle-btn");
-    if (accentToggleBtn) {
-        accentToggleBtn.addEventListener("click", function() {
-            document.body.classList.toggle("accent-red");
-            const isRed = document.body.classList.contains("accent-red");
-            localStorage.setItem("preferred_accent", isRed ? "red" : "green");
-        });
-    }
+
 
     // Initialize language from localStorage or default
     const savedLang = localStorage.getItem("preferred_lang");
