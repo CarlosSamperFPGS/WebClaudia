@@ -49,6 +49,7 @@ const translations = {
         cv_b4: "Artistas valencianos contemporáneos. Berenguer Palau, Lorenzo. València 1997.",
         cv_b5: "Museu d’art contemporani de Vilafamés, Vicente Aguilera Cerni. Blasco Carrascosa, Juan Angel. Generalitat Valenciana 2001.",
         cv_b6: "Ceps: Vida i mort. Ajuntament de Vila-real, 2023. ISBN: 978-84-18108-45-7",
+        cv_b7: "Claudia i Manuela. Manuela Ballester - Claudia de Vilafamés. MACVAC 2022. ISBN: 978-84-09-38661-1",
         
         // Collections page
         col_title: "COL·LECCIONS",
@@ -148,6 +149,7 @@ const translations = {
         cv_b4: "Artistas valencianos contemporáneos. Berenguer Palau, Lorenzo. Valencia 1997.",
         cv_b5: "Museu d’art contemporani de Vilafamés, Vicente Aguilera Cerni. Blasco Carrascosa, Juan Angel. Generalitat Valenciana 2001.",
         cv_b6: "Ceps: Vida i mort. Ajuntament de Vila-real, 2023. ISBN: 978-84-18108-45-7",
+        cv_b7: "Claudia i Manuela. Manuela Ballester - Claudia de Vilafamés. MACVAC 2022. ISBN: 978-84-09-38661-1",
         
         // Collections page
         col_title: "COLECCIONES",
@@ -247,6 +249,7 @@ const translations = {
         cv_b4: "Artistas valencianos contemporáneos. Berenguer Palau, Lorenzo. Valencia 1997.",
         cv_b5: "Museu d’art contemporani de Vilafamés, Vicente Aguilera Cerni. Blasco Carrascosa, Juan Angel. Generalitat Valenciana 2001.",
         cv_b6: "Ceps: Vida i mort. Ajuntament de Vila-real, 2023. ISBN: 978-84-18108-45-7",
+        cv_b7: "Claudia i Manuela. Manuela Ballester - Claudia de Vilafamés. MACVAC 2022. ISBN: 978-84-09-38661-1",
         
         // Collections page
         col_title: "COLLECTIONS",
